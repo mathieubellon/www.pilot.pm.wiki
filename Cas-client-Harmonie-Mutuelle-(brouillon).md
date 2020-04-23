@@ -41,3 +41,6 @@ Sabine Rebitzer
 Un autre bénéfice constaté chez Harmonie Mutuelle : la vision d’ensemble et en temps réel des prises de parole de l’entreprise grâce au calendrier. 
 
 En cinq ans d’utilisation, Pilot permis à Harmonie Mutuelle d’optimiser le process et le temps dédié à chaque étape de la stratégie de contenus. 
+
+
+Nb : lien vers la version google docs : https://docs.google.com/document/d/14l_4NZrfC2RvKvA4sBq6i4nbbVIHWClpC4_XSuZ2wxQ/edit?usp=sharing
