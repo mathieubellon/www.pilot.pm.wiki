@@ -1,4 +1,4 @@
-**Sabine Rebitzer, responsable du rayonnement des contenus chez Harmonie Mutuelle : **
+**Sabine Rebitzer, responsable du rayonnement des contenus chez Harmonie Mutuelle:**
 
 "On sent que Pilot a été développé dans la volonté de répondre aux besoins des utilisateurs, il répond vraiment aux besoins des métiers de la communication."
 
