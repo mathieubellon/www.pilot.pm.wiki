@@ -15,3 +15,5 @@ https://www.designresourc.es
 
 ### Marques de vélos :
 https://www.solebicycles.com/
+http://www.lafraisecycles.fr/
+
