@@ -15,4 +15,5 @@ On sent que Pilot a été développé dans la volonté de répondre aux besoins 
 **Chloé Larmignat, Content & social media manager chez Primagaz**
 
 "La force de Pilot c’est de s’être concentré sur les métiers qui gravitent autour de la production de contenu "
+"Le temps de recherche des contenus a été divisé par deux"
 
