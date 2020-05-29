@@ -1,0 +1,3 @@
+"200 euros / mois c'est pas un problème si il y a la possiblité de publier avec de bonnes statistiques"
+"Pilot et son calendreir sont op mais me demander de publier et d'aller récupérer des stats c'est me donner que 50% de la solution que je recherche"
+"Je préfère être limité en nombre de personnes parce que me limiter à 100 contenus c'est pas restrictif, c'est le niveau acceptable pour encore être géré sur un Drive"
