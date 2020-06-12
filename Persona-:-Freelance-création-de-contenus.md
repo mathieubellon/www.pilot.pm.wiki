@@ -15,3 +15,8 @@ Et surtout beaucoup s’en tiennent encore aux mails alors qu’on pourrait pens
 
 "Je n'ai pas énormément bossé sur des gros projets collaboratifs, une fois j’ai été intégrée dans une équipe via Asana. Sinon c’est par mail et récemment whatsapp"
 Pour les demandes de modification par exemple, "S’il s’agit de simples aller-retours par mails ça va, s’il s’agit d’avoir une vision globale du projet, il vaut mieux un outil collaboratif, et dans ce cas je préfère Trello ou team office."
+
+**Charlotte Pons, Content marketer freelance + fondatrice Hellia 
+
+-Utilise google drive et trello qu'elle a du mal a faire accepter par certains clients
+- ne serait pas ok pour utiliser une solution payante tant qu'il n'y a pas plus de 3 personnes impliquées sur le contenu 
